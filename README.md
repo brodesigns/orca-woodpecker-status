@@ -90,7 +90,7 @@ Orca labels every plugin with a worker "Full access". Here is what this one does
 | `secrets:own` | Stores the token |
 | `notifications:show` | Desktop notification on a failed or fixed pipeline |
 
-The code is about 900 lines in `src/`, so you can read all of it before you approve.
+The code is about 1,100 lines in `src/` (without tests and demo data), so you can read all of it before you approve.
 
 <details>
 <summary>Install from source (development)</summary>
